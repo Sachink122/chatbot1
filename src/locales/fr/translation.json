@@ -1,0 +1,48 @@
+{
+  "header": {
+    "title": "Assistant de Santé Publique",
+    "subtitle": "Conseils de santé par IA"
+  },
+  "alert": {
+    "flu": "Alerte sanitaire : Les cas de grippe saisonnière augmentent. Faites-vous vacciner dans votre centre de santé le plus proche."
+  },
+  "topics": {
+    "preventive": {
+      "title": "Soins préventifs",
+      "description": "En savoir plus sur la prévention des maladies"
+    },
+    "symptoms": {
+      "title": "Vérificateur de symptômes",
+      "description": "Comprendre les symptômes courants"
+    },
+    "vaccination": {
+      "title": "Infos vaccination",
+      "description": "Obtenir les détails de la vaccination"
+    },
+    "emergency": {
+      "title": "Conseils de premiers secours",
+      "description": "Guide rapide de premiers secours"
+    }
+  },
+  "chat": {
+    "input_placeholder": "Posez une question sur la santé...",
+    "initial_message": "Bonjour ! Je suis votre assistant de santé IA. Comment puis-je vous aider aujourd'hui ?",
+    "select_or_start": "Sélectionnez une discussion dans la barre latérale ou démarrez-en une nouvelle."
+  },
+  "footer": {
+    "disclaimer": "En cas d'urgence, consultez toujours un professionnel de la santé",
+    "emergency_number": "Urgences : 15",
+    "health_helpline": "Info Santé : 112",
+    "covid_helpline": "Info COVID : 0 800 130 000"
+  },
+  "gemini": {
+    "api_key_not_found": "Clé API non trouvée. Veuillez demander à l'administrateur de configurer la clé API.",
+    "api_error": "Désolé, j'ai des difficultés à me connecter à ma base de connaissances pour le moment. Veuillez réessayer dans un instant.",
+    "topic_prompt": "Parlez-moi de {{topic}}"
+  },
+  "chat_history": {
+    "new_chat": "Nouvelle discussion",
+    "search": "Rechercher dans l'historique...",
+    "confirm_delete": "Êtes-vous sûr de vouloir supprimer cette discussion ?"
+  }
+}

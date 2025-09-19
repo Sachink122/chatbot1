@@ -1,0 +1,48 @@
+{
+  "header": {
+    "title": "공중 보건 도우미",
+    "subtitle": "AI 기반 건강 안내"
+  },
+  "alert": {
+    "flu": "건강 경보: 계절성 독감 사례가 증가하고 있습니다. 가까운 보건소에서 예방 접종을 받으세요."
+  },
+  "topics": {
+    "preventive": {
+      "title": "예방 관리",
+      "description": "질병 예방에 대해 알아보세요"
+    },
+    "symptoms": {
+      "title": "증상 확인",
+      "description": "일반적인 증상을 이해하세요"
+    },
+    "vaccination": {
+      "title": "예방 접종 정보",
+      "description": "예방 접종 세부 정보 얻기"
+    },
+    "emergency": {
+      "title": "응급 처치 팁",
+      "description": "빠른 응급 처치 안내"
+    }
+  },
+  "chat": {
+    "input_placeholder": "건강 질문하기...",
+    "initial_message": "안녕하세요! 저는 당신의 AI 건강 도우미입니다. 오늘 무엇을 도와드릴까요?",
+    "select_or_start": "사이드바에서 채팅을 선택하거나 새로 시작하세요."
+  },
+  "footer": {
+    "disclaimer": "응급 상황 시 항상 의료 전문가와 상담하세요",
+    "emergency_number": "응급: 119",
+    "health_helpline": "건강 상담: 129",
+    "covid_helpline": "코로나19 상담: 1339"
+  },
+  "gemini": {
+    "api_key_not_found": "API 키를 찾을 수 없습니다. 관리자에게 API 키를 구성하도록 요청하십시오.",
+    "api_error": "죄송합니다. 지금은 지식 베이스에 연결하는 데 문제가 있습니다. 잠시 후 다시 시도해 주세요.",
+    "topic_prompt": "{{topic}}에 대해 알려주세요"
+  },
+  "chat_history": {
+    "new_chat": "새 채팅",
+    "search": "기록 검색...",
+    "confirm_delete": "이 채팅을 삭제하시겠습니까?"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "header": {
+    "title": "Assistente di Sanità Pubblica",
+    "subtitle": "Guida sanitaria basata su IA"
+  },
+  "alert": {
+    "flu": "Allerta Sanitaria: I casi di influenza stagionale sono in aumento. Vaccinati presso il tuo centro sanitario più vicino."
+  },
+  "topics": {
+    "preventive": {
+      "title": "Cura Preventiva",
+      "description": "Impara sulla prevenzione delle malattie"
+    },
+    "symptoms": {
+      "title": "Controllo Sintomi",
+      "description": "Comprendi i sintomi comuni"
+    },
+    "vaccination": {
+      "title": "Info Vaccinazioni",
+      "description": "Ottieni dettagli sulle vaccinazioni"
+    },
+    "emergency": {
+      "title": "Consigli di Primo Soccorso",
+      "description": "Guida rapida al primo soccorso"
+    }
+  },
+  "chat": {
+    "input_placeholder": "Fai una domanda sulla salute...",
+    "initial_message": "Ciao! Sono il tuo assistente sanitario IA. Come posso aiutarti oggi?",
+    "select_or_start": "Seleziona una chat dalla barra laterale o iniziane una nuova."
+  },
+  "footer": {
+    "disclaimer": "Per le emergenze, consulta sempre un professionista sanitario",
+    "emergency_number": "Emergenza: 118",
+    "health_helpline": "Guardia Medica: 116117",
+    "covid_helpline": "Numero COVID: 1500"
+  },
+  "gemini": {
+    "api_key_not_found": "Chiave API non trovata. Chiedi all'amministratore di configurare la chiave API.",
+    "api_error": "Spiacente, al momento ho problemi a connettermi alla mia base di conoscenza. Riprova tra un momento.",
+    "topic_prompt": "Parlami di {{topic}}"
+  },
+  "chat_history": {
+    "new_chat": "Nuova Chat",
+    "search": "Cerca nella cronologia...",
+    "confirm_delete": "Sei sicuro di voler eliminare questa chat?"
+  }
+}

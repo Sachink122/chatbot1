@@ -1,0 +1,48 @@
+{
+  "header": {
+    "title": "Trợ lý Y tế Công cộng",
+    "subtitle": "Hướng dẫn sức khỏe do AI cung cấp"
+  },
+  "alert": {
+    "flu": "Cảnh báo sức khỏe: Các ca cúm mùa đang gia tăng. Hãy tiêm vắc-xin tại trung tâm y tế gần nhất."
+  },
+  "topics": {
+    "preventive": {
+      "title": "Chăm sóc phòng ngừa",
+      "description": "Tìm hiểu về phòng chống dịch bệnh"
+    },
+    "symptoms": {
+      "title": "Kiểm tra triệu chứng",
+      "description": "Hiểu các triệu chứng phổ biến"
+    },
+    "vaccination": {
+      "title": "Thông tin tiêm chủng",
+      "description": "Nhận chi tiết về tiêm chủng"
+    },
+    "emergency": {
+      "title": "Mẹo sơ cứu",
+      "description": "Hướng dẫn sơ cứu nhanh"
+    }
+  },
+  "chat": {
+    "input_placeholder": "Đặt câu hỏi về sức khỏe...",
+    "initial_message": "Xin chào! Tôi là trợ lý sức khỏe AI của bạn. Hôm nay tôi có thể giúp gì cho bạn?",
+    "select_or_start": "Chọn một cuộc trò chuyện từ thanh bên hoặc bắt đầu một cuộc trò chuyện mới."
+  },
+  "footer": {
+    "disclaimer": "Đối với các trường hợp khẩn cấp, luôn luôn tham khảo ý kiến của chuyên gia y tế",
+    "emergency_number": "Cấp cứu: 115",
+    "health_helpline": "Đường dây nóng y tế: 1900-9095",
+    "covid_helpline": "Đường dây nóng COVID: 1900-9095"
+  },
+  "gemini": {
+    "api_key_not_found": "Không tìm thấy khóa API. Vui lòng yêu cầu quản trị viên cấu hình khóa API.",
+    "api_error": "Xin lỗi, tôi đang gặp sự cố khi kết nối với cơ sở kiến thức của mình. Vui lòng thử lại sau giây lát.",
+    "topic_prompt": "Hãy cho tôi biết về {{topic}}"
+  },
+  "chat_history": {
+    "new_chat": "Trò chuyện mới",
+    "search": "Tìm kiếm lịch sử...",
+    "confirm_delete": "Bạn có chắc chắn muốn xóa cuộc trò chuyện này không?"
+  }
+}

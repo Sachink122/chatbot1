@@ -1,0 +1,48 @@
+{
+  "header": {
+    "title": "公共卫生助理",
+    "subtitle": "人工智能健康指导"
+  },
+  "alert": {
+    "flu": "健康警报：季节性流感病例正在增加。请到最近的基层医疗中心接种疫苗。"
+  },
+  "topics": {
+    "preventive": {
+      "title": "预防保健",
+      "description": "了解疾病预防"
+    },
+    "symptoms": {
+      "title": "症状检查",
+      "description": "了解常见症状"
+    },
+    "vaccination": {
+      "title": "疫苗接种信息",
+      "description": "获取疫苗接种详情"
+    },
+    "emergency": {
+      "title": "急救技巧",
+      "description": "快速急救指导"
+    }
+  },
+  "chat": {
+    "input_placeholder": "问一个健康问题...",
+    "initial_message": "你好！我是你的人工智能健康助理。今天我能为你做些什么？",
+    "select_or_start": "从侧边栏选择一个聊天或开始一个新的聊天。"
+  },
+  "footer": {
+    "disclaimer": "遇到紧急情况，请务必咨询医疗专业人士",
+    "emergency_number": "紧急电话：120",
+    "health_helpline": "健康热线：12320",
+    "covid_helpline": "新冠热线：12345"
+  },
+  "gemini": {
+    "api_key_not_found": "未找到API密钥。请要求管理员配置API密钥。",
+    "api_error": "抱歉，我现在无法连接到我的知识库。请稍后再试。",
+    "topic_prompt": "告诉我关于{{topic}}"
+  },
+  "chat_history": {
+    "new_chat": "新聊天",
+    "search": "搜索历史...",
+    "confirm_delete": "您确定要删除此聊天吗？"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "header": {
+    "title": "Public Health Assistant",
+    "subtitle": "AI-powered health guidance"
+  },
+  "alert": {
+    "flu": "Health Alert: Seasonal flu cases are increasing. Get vaccinated at your nearest PHC."
+  },
+  "topics": {
+    "preventive": {
+      "title": "Preventive Care",
+      "description": "Learn about disease prevention"
+    },
+    "symptoms": {
+      "title": "Symptom Checker",
+      "description": "Understand common symptoms"
+    },
+    "vaccination": {
+      "title": "Vaccination Info",
+      "description": "Get vaccination details"
+    },
+    "emergency": {
+      "title": "First Aid Tips",
+      "description": "Quick first aid guidance"
+    }
+  },
+  "chat": {
+    "input_placeholder": "Ask a health question...",
+    "initial_message": "Hello! I'm your AI health assistant. How can I help you today?",
+    "select_or_start": "Select a chat from the sidebar or start a new one."
+  },
+  "footer": {
+    "disclaimer": "For emergencies, always consult a healthcare professional",
+    "emergency_number": "Emergency: 108",
+    "health_helpline": "Health Helpline: 1075",
+    "covid_helpline": "COVID Helpline: 1078"
+  },
+  "gemini": {
+    "api_key_not_found": "API Key not found. Please ask the administrator to configure the API key.",
+    "api_error": "Sorry, I'm having trouble connecting to my knowledge base right now. Please try again in a moment.",
+    "topic_prompt": "Tell me about {{topic}}"
+  },
+  "chat_history": {
+    "new_chat": "New Chat",
+    "search": "Search history...",
+    "confirm_delete": "Are you sure you want to delete this chat?"
+  }
+}

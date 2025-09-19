@@ -1,0 +1,48 @@
+{
+  "header": {
+    "title": "Halk Sağlığı Asistanı",
+    "subtitle": "Yapay zeka destekli sağlık rehberliği"
+  },
+  "alert": {
+    "flu": "Sağlık Uyarısı: Mevsimsel grip vakaları artıyor. En yakın sağlık ocağında aşı olun."
+  },
+  "topics": {
+    "preventive": {
+      "title": "Önleyici Bakım",
+      "description": "Hastalıkların önlenmesi hakkında bilgi edinin"
+    },
+    "symptoms": {
+      "title": "Belirti Kontrolü",
+      "description": "Yaygın belirtileri anlayın"
+    },
+    "vaccination": {
+      "title": "Aşı Bilgisi",
+      "description": "Aşı detaylarını alın"
+    },
+    "emergency": {
+      "title": "İlk Yardım İpuçları",
+      "description": "Hızlı ilk yardım rehberi"
+    }
+  },
+  "chat": {
+    "input_placeholder": "Bir sağlık sorusu sorun...",
+    "initial_message": "Merhaba! Ben yapay zeka sağlık asistanınızım. Bugün size nasıl yardımcı olabilirim?",
+    "select_or_start": "Kenar çubuğundan bir sohbet seçin veya yeni bir tane başlatın."
+  },
+  "footer": {
+    "disclaimer": "Acil durumlar için daima bir sağlık uzmanına danışın",
+    "emergency_number": "Acil: 112",
+    "health_helpline": "Sağlık Danışma Hattı: 184",
+    "covid_helpline": "COVID Danışma Hattı: 184"
+  },
+  "gemini": {
+    "api_key_not_found": "API Anahtarı bulunamadı. Lütfen yöneticiden API anahtarını yapılandırmasını isteyin.",
+    "api_error": "Üzgünüm, şu anda bilgi tabanıma bağlanmada sorun yaşıyorum. Lütfen bir süre sonra tekrar deneyin.",
+    "topic_prompt": "Bana {{topic}} hakkında bilgi ver"
+  },
+  "chat_history": {
+    "new_chat": "Yeni Sohbet",
+    "search": "Geçmişte ara...",
+    "confirm_delete": "Bu sohbeti silmek istediğinizden emin misiniz?"
+  }
+}

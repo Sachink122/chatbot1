@@ -1,0 +1,48 @@
+{
+  "header": {
+    "title": "Asistente de Salud Pública",
+    "subtitle": "Guía de salud impulsada por IA"
+  },
+  "alert": {
+    "flu": "Alerta de salud: Los casos de gripe estacional están aumentando. Vacúnese en su centro de salud más cercano."
+  },
+  "topics": {
+    "preventive": {
+      "title": "Cuidado Preventivo",
+      "description": "Aprenda sobre la prevención de enfermedades"
+    },
+    "symptoms": {
+      "title": "Verificador de Síntomas",
+      "description": "Entienda los síntomas comunes"
+    },
+    "vaccination": {
+      "title": "Información de Vacunación",
+      "description": "Obtenga detalles de vacunación"
+    },
+    "emergency": {
+      "title": "Consejos de Primeros Auxilios",
+      "description": "Guía rápida de primeros auxilios"
+    }
+  },
+  "chat": {
+    "input_placeholder": "Haga una pregunta de salud...",
+    "initial_message": "¡Hola! Soy tu asistente de salud de IA. ¿Cómo puedo ayudarte hoy?",
+    "select_or_start": "Seleccione un chat de la barra lateral o inicie uno nuevo."
+  },
+  "footer": {
+    "disclaimer": "Para emergencias, consulte siempre a un profesional de la salud",
+    "emergency_number": "Emergencia: 911",
+    "health_helpline": "Línea de ayuda de salud: 112",
+    "covid_helpline": "Línea de ayuda COVID: 061"
+  },
+  "gemini": {
+    "api_key_not_found": "Clave de API no encontrada. Pida al administrador que configure la clave de API.",
+    "api_error": "Lo siento, estoy teniendo problemas para conectarme a mi base de conocimientos en este momento. Por favor, inténtelo de nuevo en un momento.",
+    "topic_prompt": "Háblame de {{topic}}"
+  },
+  "chat_history": {
+    "new_chat": "Nuevo chat",
+    "search": "Buscar en el historial...",
+    "confirm_delete": "¿Estás seguro de que quieres eliminar este chat?"
+  }
+}

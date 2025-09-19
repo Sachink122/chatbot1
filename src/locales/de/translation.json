@@ -1,0 +1,48 @@
+{
+  "header": {
+    "title": "Assistent für öffentliche Gesundheit",
+    "subtitle": "KI-gestützte Gesundheitsberatung"
+  },
+  "alert": {
+    "flu": "Gesundheitswarnung: Die Fälle von saisonaler Grippe nehmen zu. Lassen Sie sich in Ihrem nächsten Gesundheitszentrum impfen."
+  },
+  "topics": {
+    "preventive": {
+      "title": "Vorsorge",
+      "description": "Erfahren Sie mehr über Krankheitsprävention"
+    },
+    "symptoms": {
+      "title": "Symptom-Checker",
+      "description": "Verstehen Sie häufige Symptome"
+    },
+    "vaccination": {
+      "title": "Impf-Info",
+      "description": "Erhalten Sie Impfdetails"
+    },
+    "emergency": {
+      "title": "Erste-Hilfe-Tipps",
+      "description": "Schnelle Erste-Hilfe-Anleitung"
+    }
+  },
+  "chat": {
+    "input_placeholder": "Stellen Sie eine Gesundheitsfrage...",
+    "initial_message": "Hallo! Ich bin Ihr KI-Gesundheitsassistent. Wie kann ich Ihnen heute helfen?",
+    "select_or_start": "Wählen Sie einen Chat aus der Seitenleiste oder starten Sie einen neuen."
+  },
+  "footer": {
+    "disclaimer": "In Notfällen immer einen Arzt konsultieren",
+    "emergency_number": "Notruf: 112",
+    "health_helpline": "Ärztlicher Bereitschaftsdienst: 116117",
+    "covid_helpline": "COVID-Hotline: 116117"
+  },
+  "gemini": {
+    "api_key_not_found": "API-Schlüssel nicht gefunden. Bitten Sie den Administrator, den API-Schlüssel zu konfigurieren.",
+    "api_error": "Entschuldigung, ich habe im Moment Probleme, mich mit meiner Wissensdatenbank zu verbinden. Bitte versuchen Sie es in einem Moment erneut.",
+    "topic_prompt": "Erzählen Sie mir von {{topic}}"
+  },
+  "chat_history": {
+    "new_chat": "Neuer Chat",
+    "search": "Verlauf durchsuchen...",
+    "confirm_delete": "Möchten Sie diesen Chat wirklich löschen?"
+  }
+}

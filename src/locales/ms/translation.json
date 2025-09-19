@@ -1,0 +1,48 @@
+{
+  "header": {
+    "title": "Pembantu Kesihatan Awam",
+    "subtitle": "Panduan kesihatan dikuasakan AI"
+  },
+  "alert": {
+    "flu": "Amaran Kesihatan: Kes selesema bermusim semakin meningkat. Dapatkan vaksin di Klinik Kesihatan terdekat."
+  },
+  "topics": {
+    "preventive": {
+      "title": "Penjagaan Pencegahan",
+      "description": "Ketahui tentang pencegahan penyakit"
+    },
+    "symptoms": {
+      "title": "Penyemak Simptom",
+      "description": "Fahami simptom biasa"
+    },
+    "vaccination": {
+      "title": "Maklumat Vaksinasi",
+      "description": "Dapatkan butiran vaksinasi"
+    },
+    "emergency": {
+      "title": "Petua Pertolongan Cemas",
+      "description": "Panduan pertolongan cemas pantas"
+    }
+  },
+  "chat": {
+    "input_placeholder": "Tanya soalan kesihatan...",
+    "initial_message": "Helo! Saya pembantu kesihatan AI anda. Bagaimana saya boleh bantu anda hari ini?",
+    "select_or_start": "Pilih sembang dari bar sisi atau mulakan yang baru."
+  },
+  "footer": {
+    "disclaimer": "Untuk kecemasan, sentiasa rujuk kepada profesional penjagaan kesihatan",
+    "emergency_number": "Kecemasan: 999",
+    "health_helpline": "Talian Bantuan Kesihatan: 03-88833888",
+    "covid_helpline": "Talian Bantuan COVID: 1800-88-8828"
+  },
+  "gemini": {
+    "api_key_not_found": "Kunci API tidak ditemui. Sila minta pentadbir untuk mengkonfigurasi kunci API.",
+    "api_error": "Maaf, saya menghadapi masalah menyambung ke pangkalan pengetahuan saya sekarang. Sila cuba lagi sebentar lagi.",
+    "topic_prompt": "Beritahu saya tentang {{topic}}"
+  },
+  "chat_history": {
+    "new_chat": "Sembang Baru",
+    "search": "Cari sejarah...",
+    "confirm_delete": "Adakah anda pasti mahu memadamkan sembang ini?"
+  }
+}

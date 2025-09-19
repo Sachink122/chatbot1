@@ -1,0 +1,48 @@
+{
+  "header": {
+    "title": "公衆衛生アシスタント",
+    "subtitle": "AIによる健康ガイダンス"
+  },
+  "alert": {
+    "flu": "健康アラート：季節性インフルエンザの症例が増加しています。最寄りのプライマリヘルスケアセンターでワクチンを接種してください。"
+  },
+  "topics": {
+    "preventive": {
+      "title": "予防ケア",
+      "description": "病気の予防について学ぶ"
+    },
+    "symptoms": {
+      "title": "症状チェッカー",
+      "description": "一般的な症状を理解する"
+    },
+    "vaccination": {
+      "title": "予防接種情報",
+      "description": "予防接種の詳細を入手する"
+    },
+    "emergency": {
+      "title": "応急処置のヒント",
+      "description": "迅速な応急処置ガイダンス"
+    }
+  },
+  "chat": {
+    "input_placeholder": "健康に関する質問をする...",
+    "initial_message": "こんにちは！私はあなたのAIヘルスアシスタントです。今日はどのようにお手伝いできますか？",
+    "select_or_start": "サイドバーからチャットを選択するか、新しいチャットを開始してください。"
+  },
+  "footer": {
+    "disclaimer": "緊急の場合は、必ず医療専門家にご相談ください",
+    "emergency_number": "救急：119",
+    "health_helpline": "健康相談：#7119",
+    "covid_helpline": "COVID相談：0120-565653"
+  },
+  "gemini": {
+    "api_key_not_found": "APIキーが見つかりません。管理者にAPIキーの設定を依頼してください。",
+    "api_error": "申し訳ありませんが、現在ナレッジベースに接続できません。しばらくしてからもう一度お試しください。",
+    "topic_prompt": "{{topic}}について教えてください"
+  },
+  "chat_history": {
+    "new_chat": "新しいチャット",
+    "search": "履歴を検索...",
+    "confirm_delete": "このチャットを削除してもよろしいですか？"
+  }
+}
