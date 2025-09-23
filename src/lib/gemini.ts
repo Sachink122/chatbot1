@@ -28,27 +28,14 @@ const safetySettings = [
 ];
 
 const languageMap: { [key: string]: string } = {
-  en: "English",
-  zh: "Mandarin Chinese",
+ en: "English",
   hi: "Hindi",
-  es: "Spanish",
-  fr: "French",
-  ar: "Modern Standard Arabic",
-  bn: "Bengali",
-  ru: "Russian",
-  pt: "Portuguese",
-  ur: "Urdu",
-  de: "German",
-  ja: "Japanese",
   mr: "Marathi",
+  pa: "Punjabi",
+  bn: "Bengali",
   te: "Telugu",
-  vi: "Vietnamese",
-  ko: "Korean",
   ta: "Tamil",
-  tr: "Turkish",
   it: "Italian",
-  lah: "Lahnda",
-  fa: "Persian",
   ms: "Malay",
 };
 
