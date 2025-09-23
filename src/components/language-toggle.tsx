@@ -19,27 +19,15 @@ import {
 
 const languages = [
     { code: 'en', name: 'English' },
-    { code: 'zh', name: '中文 (Chinese)' },
-    { code: 'es', name: 'Español (Spanish)' },
-    { code: 'ar', name: 'العربية (Arabic)' },
-    { code: 'fr', name: 'Français (French)' },
-    { code: 'fa', name: 'فارسی (Persian)' },
-    { code: 'de', name: 'Deutsch (German)' },
-    { code: 'ru', name: 'Русский (Russian)' },
-    { code: 'ms', name: 'Bahasa Melayu (Malay)' },
-    { code: 'pt', name: 'Português (Portuguese)' },
+    { code: 'hi', name: 'Hindi(हिन्दी)' },
+    { code: 'mr', name: 'Marathi (मराठी)' },
+    { code: 'pa', name: 'Punjabi (ਪੰਜਾਬੀ)' },
+    { code: 'bn', name: 'Bengali (বাংলা)' },
+    { code: 'te', name: 'Telugu (తెలుగు)' },
+    { code: 'ta', name: 'Tamil (Tamil)' },
     { code: 'it', name: 'Italiano (Italian)' },
-    { code: 'tr', name: 'Türkçe (Turkish)' },
-    { code: 'lah', name: 'Lahnda' },
-    { code: 'ta', name: 'தமிழ் (Tamil)' },
-    { code: 'ur', name: 'اردو (Urdu)' },
-    { code: 'ko', name: '한국어 (Korean)' },
-    { code: 'hi', name: 'हिन्दी (Hindi)' },
-    { code: 'bn', name: 'বাংলা (Bengali)' },
-    { code: 'ja', name: '日本語 (Japanese)' },
-    { code: 'vi', name: 'Tiếng Việt (Vietnamese)' },
-    { code: 'te', name: 'తెలుగు (Telugu)' },
-    { code: 'mr', name: 'मराठी (Marathi)' },
+    { code: 'ms', name: 'Bahasa Melayu (Malay)' },
+    
 ];
 
 export function LanguageToggle() {
